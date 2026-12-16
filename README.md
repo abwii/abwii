@@ -22,10 +22,10 @@ I have worked on projects for:
 
 …and others.
 
-## Stack
-**Frontend:** TypeScript · React · Next.js · Vue.js
-**Backend:** Node.js · Java · PostgreSQL · RabbitMQ
-**Tooling:** Docker · GitHub Actions · Turborepo · Rust
+## Main Stack
+- **Frontend:** TypeScript · React · Next.js · Vue.js
+- **Backend:** Node.js · Java · PostgreSQL · RabbitMQ
+- **Tooling:** Docker · GitHub Actions · Turborepo · Rust
 
 ## Elsewhere
 [Portfolio](https://wassimbacha.dev) · [LinkedIn](https://www.linkedin.com/in/bacha-wassim)
