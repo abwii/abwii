@@ -9,6 +9,19 @@ to Node.js APIs, CI/CD and deployment. 5 years of hands-on experience
 - subscription-portal: Stripe subscriptions, idempotent webhooks, billing lifecycle and loyalty tiers (in progress)
 - [cs-analyser](https://github.com/abwii/CS_Analyser): Rust + React tool that parses CS2 demos and visualizes tactics (in progress)
 
+## Projects & clients
+I have worked on projects for:
+
+- **Renault**
+- **Air France**
+- **Disneyland Paris**
+- **Hanover Displays**
+- **ADventori**
+- **The COOL Company**
+- **La Centrale**
+
+…and others.
+
 ## Stack
 **Frontend:** TypeScript · React · Next.js · Vue.js
 **Backend:** Node.js · Java · PostgreSQL · RabbitMQ
