@@ -9,6 +9,7 @@ to Node.js APIs, CI/CD and deployment. 5 years of hands-on experience
 - [cs-analyser](https://github.com/abwii/CS_Analyser): Rust + React tool that parses CS2 demos and visualizes tactics (in progress)
 - [job-tracker](https://github.com/abwii/job-tracker): API NestJS, worker Python événementiel (Kafka), front Vue 3, infra Terraform/Kubernetes/Ansible, observabilité Prometheus/Grafana, CI/CD GitHub Actions.
 - [subscription-portal](https://github.com/abwii/subscription-portal): Stripe subscriptions, idempotent webhooks, billing lifecycle and loyalty tiers (in progress)
+- other...
 
 ## Projects & clients
 I have worked on projects for:
