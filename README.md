@@ -8,6 +8,7 @@ I build TypeScript web products end to end, from React/Next.js interfaces to Nod
 - [CS_Analyser](https://github.com/abwii/CS_Analyser): Counter-Strike 2 demo analysis platform with a Go API, a Rust parser (demoparser2) and a React frontend, processed asynchronously through a queue.
 - [free-piano](https://github.com/abwii/free-piano): free piano learning web app that recognises notes and chords through the microphone, installable and usable offline. [Try it online](https://abwii.github.io/free-piano/).
 - [MuteBeep](https://github.com/abwii/MuteBeep): Vencord plugin that beeps when you talk while muted in a Discord voice channel (TypeScript, Web Audio API).
+- more
 
 ## Recently completed
 - [job-tracker](https://github.com/abwii/job-tracker): job application tracker. NestJS API, Vue 3 frontend, Python worker consuming Kafka events, Kubernetes manifests tested with kind, Terraform and Ansible, Prometheus/Grafana, GitHub Actions CI.
