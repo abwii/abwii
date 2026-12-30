@@ -10,10 +10,6 @@ I build TypeScript web products end to end, from React/Next.js interfaces to Nod
 - [MuteBeep](https://github.com/abwii/MuteBeep): Vencord plugin that beeps when you talk while muted in a Discord voice channel (TypeScript, Web Audio API).
 - more
 
-## Recently completed
-- [job-tracker](https://github.com/abwii/job-tracker): job application tracker. NestJS API, Vue 3 frontend, Python worker consuming Kafka events, Kubernetes manifests tested with kind, Terraform and Ansible, Prometheus/Grafana, GitHub Actions CI.
-- [prod-ready-template](https://github.com/abwii/prod-ready-template): pnpm/Turborepo monorepo template (Next.js, Fastify, PostgreSQL) with CI and Fly.io deployment.
-
 ## Projects & clients
 I have worked on projects for:
 
